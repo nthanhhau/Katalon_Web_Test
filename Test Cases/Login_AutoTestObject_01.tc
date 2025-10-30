@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>This is a negative test for login form!</description>
+   <name>Login_AutoTestObject_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>662fb684-5449-4930-bf15-339412cae268</testCaseGuid>
+</TestCaseEntity>

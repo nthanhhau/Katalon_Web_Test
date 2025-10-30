@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>RequestAPI_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8ff57d2d-16b5-4ebd-97a3-bf717d2e6903</testCaseGuid>
+</TestCaseEntity>

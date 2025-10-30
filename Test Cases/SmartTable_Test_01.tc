@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SmartTable_Test_01</name>
+   <tag>REG2</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00ff9b79-c439-4fc6-a22c-4941cec061e5</testCaseGuid>
+</TestCaseEntity>

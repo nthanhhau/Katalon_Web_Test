@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test checkbox</description>
+   <name>Practice_Checkbox_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f7105db-d2e4-4c83-8b34-8cfdf7deab2b</testCaseGuid>
+</TestCaseEntity>

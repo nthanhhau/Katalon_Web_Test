@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Practice_Navigation_Commands_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>33249f08-2261-428a-b494-75bbdf257fd1</testCaseGuid>
+</TestCaseEntity>

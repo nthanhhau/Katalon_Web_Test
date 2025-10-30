@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>This TC is created to test dropdown elements</description>
+   <name>Practice_Dropdown_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a6c7c15b-06ed-4097-8e00-e4dd71d94881</testCaseGuid>
+</TestCaseEntity>

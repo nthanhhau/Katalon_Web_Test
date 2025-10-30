@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>This is used to test login form!</description>
+   <name>Login_ManualTestObject_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>76efd00b-b2ff-4752-bf7c-a2474f03d796</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test Radio button</description>
+   <name>Practice_Radio_Button_01</name>
+   <tag>REG1</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bdbb2384-e433-4b45-8f9b-f9ac73939301</testCaseGuid>
+</TestCaseEntity>
